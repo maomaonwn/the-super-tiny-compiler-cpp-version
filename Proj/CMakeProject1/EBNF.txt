@@ -1,0 +1,44 @@
+##This is EBNF grammar, AST is defined based on it.
+
+Program    ::= { Declaration } ;
+
+Declaration ::= FuncDef | VarDecl ;
+
+FuncDef    ::= Type IDENT "(" [ParamList] ")" Block ;
+ParamList  ::= Param { "," Param } ;
+Param      ::= Type IDENT ;
+
+VarDecl    ::= Type IDENT [ "=" Expr ] ";" ;
+
+Block      ::= "{" { Statement } "}" ;
+
+Statement  ::=
+    Block
+  | Expr ";"
+  | "if" "(" Expr ")" Statement [ "else" Statement ]
+  | "while" "(" Expr ")" Statement
+  | "return" Expr? ";"
+  ;
+
+Expr       ::=
+    AssignExpr
+  ;
+
+AssignExpr ::= OrExpr ( "=" AssignExpr )? ;
+
+OrExpr     ::= AndExpr { "||" AndExpr } ;
+AndExpr    ::= EqExpr { "&&" EqExpr } ;
+EqExpr     ::= RelExpr { ("==" | "!=") RelExpr } ;
+RelExpr    ::= AddExpr { ("<" | "<=" | ">" | ">=") AddExpr } ;
+AddExpr    ::= MulExpr { ("+" | "-") MulExpr } ;
+MulExpr    ::= UnaryExpr { ("*" | "/") UnaryExpr } ;
+UnaryExpr  ::= ( "!" | "-" ) UnaryExpr | PrimaryExpr ;
+PrimaryExpr::= INT_CONST
+             | IDENT
+             | "(" Expr ")"
+             | IDENT "(" [ExprList] ")"   // º¯Êýµ÷ÓÃ
+             ;
+
+ExprList   ::= Expr { "," Expr } ;
+
+Type       ::= "int" | "void" ;
