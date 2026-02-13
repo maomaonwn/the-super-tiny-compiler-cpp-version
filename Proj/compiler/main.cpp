@@ -1,19 +1,19 @@
 #include<iostream>
 #include"tokenizer.h"
+#include"parser.h"
 
 using namespace std;
 
 int main()
 {
-	string input = "(add 123 (concat \"foo\" \"bar\"))";
+	string input = "(add 2 (subtract 4 2))";
 
-	Tokenizer lexer;
-	auto tokens = lexer.tokenize(input);
+	Tokenizer tokenizer;
+	auto tokens = tokenizer.tokenize(input);
 
-	for (const auto& t : tokens)
-	{
-		cout << "Type: " << t.type << " Value: " << t.value << endl;
-	}
+	Parser parser;
+	auto ast = parser.parse(tokens);
+	ast->print();
 
 	return 0;
 }

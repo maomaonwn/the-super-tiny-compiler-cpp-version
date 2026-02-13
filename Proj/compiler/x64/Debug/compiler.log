@@ -1,4 +1,2 @@
-﻿  main.cpp
-  tokenizer.cpp
-  正在生成代码...
+﻿  parser.cpp
   compiler.vcxproj -> C:\Programming\Git\CppCompiler\Proj\x64\Debug\compiler.exe
