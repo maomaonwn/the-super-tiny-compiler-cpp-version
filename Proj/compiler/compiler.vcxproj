@@ -126,6 +126,8 @@
     <ClCompile Include="main.cpp" />
     <ClCompile Include="parser.cpp" />
     <ClCompile Include="tokenizer.cpp" />
+    <ClCompile Include="traverser.cpp" />
+    <ClCompile Include="visitor.cpp" />
   </ItemGroup>
   <ItemGroup>
     <Text Include="EBNF.txt" />
@@ -134,6 +136,8 @@
     <ClInclude Include="ast.h" />
     <ClInclude Include="parser.h" />
     <ClInclude Include="tokenizer.h" />
+    <ClInclude Include="traverser.h" />
+    <ClInclude Include="visitor.h" />
   </ItemGroup>
   <Import Project="$(VCTargetsPath)\Microsoft.Cpp.targets" />
   <ImportGroup Label="ExtensionTargets">
