@@ -48,6 +48,9 @@
     <ClCompile Include="new_ast.cpp">
       <Filter>源文件\transfomer</Filter>
     </ClCompile>
+    <ClCompile Include="ast.cpp">
+      <Filter>源文件</Filter>
+    </ClCompile>
   </ItemGroup>
   <ItemGroup>
     <Text Include="EBNF.txt" />
