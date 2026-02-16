@@ -19,6 +19,12 @@
     <Filter Include="源文件\ast traverser">
       <UniqueIdentifier>{15da85ac-e4af-40e7-93ba-51d82c878523}</UniqueIdentifier>
     </Filter>
+    <Filter Include="头文件\transformer">
+      <UniqueIdentifier>{cbce1676-a364-48be-834d-67a67133126b}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="源文件\transfomer">
+      <UniqueIdentifier>{0b57e13a-1e51-4972-b90f-46d59298a4cc}</UniqueIdentifier>
+    </Filter>
   </ItemGroup>
   <ItemGroup>
     <ClCompile Include="main.cpp">
@@ -35,6 +41,12 @@
     </ClCompile>
     <ClCompile Include="visitor.cpp">
       <Filter>源文件\ast traverser</Filter>
+    </ClCompile>
+    <ClCompile Include="transformer.cpp">
+      <Filter>源文件\transfomer</Filter>
+    </ClCompile>
+    <ClCompile Include="new_ast.cpp">
+      <Filter>源文件\transfomer</Filter>
     </ClCompile>
   </ItemGroup>
   <ItemGroup>
@@ -55,6 +67,12 @@
     </ClInclude>
     <ClInclude Include="traverser.h">
       <Filter>头文件\ast traverser</Filter>
+    </ClInclude>
+    <ClInclude Include="new_ast.h">
+      <Filter>头文件\transformer</Filter>
+    </ClInclude>
+    <ClInclude Include="transformer.h">
+      <Filter>头文件\transformer</Filter>
     </ClInclude>
   </ItemGroup>
 </Project>

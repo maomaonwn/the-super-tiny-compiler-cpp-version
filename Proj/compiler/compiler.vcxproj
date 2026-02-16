@@ -124,8 +124,10 @@
   </ItemDefinitionGroup>
   <ItemGroup>
     <ClCompile Include="main.cpp" />
+    <ClCompile Include="new_ast.cpp" />
     <ClCompile Include="parser.cpp" />
     <ClCompile Include="tokenizer.cpp" />
+    <ClCompile Include="transformer.cpp" />
     <ClCompile Include="traverser.cpp" />
     <ClCompile Include="visitor.cpp" />
   </ItemGroup>
@@ -134,8 +136,10 @@
   </ItemGroup>
   <ItemGroup>
     <ClInclude Include="ast.h" />
+    <ClInclude Include="new_ast.h" />
     <ClInclude Include="parser.h" />
     <ClInclude Include="tokenizer.h" />
+    <ClInclude Include="transformer.h" />
     <ClInclude Include="traverser.h" />
     <ClInclude Include="visitor.h" />
   </ItemGroup>

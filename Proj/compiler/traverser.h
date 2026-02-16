@@ -5,7 +5,6 @@
 //<summary>
 //AST遍历器，按顺序遍历每个AST节点，并在访问时执行对应逻辑。
 //</summary>
-
 class Traverser
 {
 public:

@@ -27,7 +27,7 @@ struct Visitor
 };
 
 /// <summary>
-/// 调试版本的Visitor
+/// 简单的调试Visitor，仅增加了打印语句
 /// </summary>
 struct PrintVisitor : Visitor
 {
