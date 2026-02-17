@@ -13,17 +13,19 @@ void StringLiteral::print(int indent) const
 void CallExpression::print(int indent) const
 {
 	std::cout << std::string(indent, ' ')
-		<< "CallExpression: " << name << std::endl;
+		<< "CallExpression: " << name << "(" << std::endl;
 
 	for (const auto& p : params)
 	{
 		p->print(indent + 2);
 	}
+
+	std::cout << std::string(indent,' ') <<  ")" << std::endl;
 }
 
 void Program::print(int indent) const
 {
-	std::cout << "Program" << std::endl;
+	std::cout << "Program£¨Lisp Style AST£©" << std::endl;
 	for (const auto& node : body)
 	{
 		node->print(indent + 2);

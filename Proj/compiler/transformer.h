@@ -12,7 +12,8 @@ public:
     std::unique_ptr<NewProgram> new_ast;
 
     //映射表：旧AST节点 -> 新AST容器的指针
-    std::unordered_map<ASTNode*, std::vector<std::unique_ptr<NewASTNode>>*> map;
+    std::unordered_map<ASTNode*, void*> map;  //void*: Cpp风格的AST中目前涉及了三层继承关系，又因为用到容器，转换关系就比较复杂，有些转换就没有成功，比如说                                                       CppStmt、CppExpr -> NewASTNode的转换。所以这里使用了void*来存储，实现通用性。
+                                              //没有继承关系或者和Lisp一样只有两层继承关系的AST，可以直接使用具体类型的指针来存储，比如说写vector<unique_ptr<NewASTNode>>*
 
     //构造函数
     TransformerVisitor();
@@ -23,7 +24,7 @@ public:
     void enterStringLiteral(StringLiteral* node, ASTNode* parent) override;
     void enterCallExpression(CallExpression* node, ASTNode* parent) override;
 
-    //退出节点时不需要操作，但必须覆盖纯虚函数
+    //退出节点时，本项目里没有打算写操作
     void exitProgram(Program* node, ASTNode* parent) override;
     void exitCallExpression(CallExpression* node, ASTNode* parent) override;
     void exitNumberLiteral(NumberLiteral* node, ASTNode* parent) override;

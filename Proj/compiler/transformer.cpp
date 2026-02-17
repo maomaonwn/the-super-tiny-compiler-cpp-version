@@ -17,12 +17,13 @@ void TransformerVisitor::enterNumberLiteral(NumberLiteral * node, ASTNode * pare
 {
 	std::cout << "Entering NumberLiteral" << std::endl;
 
-	auto newNode = std::make_unique<NewNumberLiteral>();
+	auto newNode = std::make_unique<CppNumberLiteral>();
 	newNode->value = node->value;
 
 	if (map.count(parent))
 	{
-		map[parent]->push_back(std::move(newNode));
+		auto target = static_cast<std::vector<std::unique_ptr<CppExpr>>*>(map[parent]);
+		target->push_back(std::move(newNode));
 	}
 }
 
@@ -30,12 +31,13 @@ void TransformerVisitor::enterStringLiteral(StringLiteral * node, ASTNode * pare
 {
 	std::cout << "Entering StringLiteral" << std::endl;
 
-	auto newNode = std::make_unique<NewStringLiteral>();
+	auto newNode = std::make_unique<CppStringLiteral>();
 	newNode->value = node->value;
 
 	if (map.count(parent))
 	{
-		map[parent]->push_back(std::move(newNode));
+		auto target = static_cast<std::vector<std::unique_ptr<CppExpr>>*>(map[parent]);
+		target->push_back(std::move(newNode));
 	}
 }
 
@@ -43,24 +45,25 @@ void TransformerVisitor::enterCallExpression(CallExpression * node, ASTNode * pa
 {
 	std::cout << "Entering CallExpression" << std::endl;
 
-	auto expression = std::make_unique<NewCallExpression>();
+	auto expression = std::make_unique<CppCallExpression>();
+	expression->name = node->name;
 
-	expression->ident = std::make_unique<Identifier>();
-	expression->ident->name = node->name;
-
-	map[node] = &(expression->params);
+	map[node] = &(expression->arguments);
 
 	//判断是否需要包裹ExpressionStatement
 	if (dynamic_cast<Program*>(parent))
 	{
-		auto stmt = std::make_unique<ExpressionStatement>();
-		stmt->callExpression = std::move(expression);
-		map[parent]->push_back(std::move(stmt));
+		auto stmt = std::make_unique<CppExpressionStatement>();
+		stmt->expr = std::move(expression);
+		
+		auto parentBody = static_cast<std::vector<std::unique_ptr<CppStmt>>*>(map[parent]);
+		parentBody->push_back(std::move(stmt));
 	}
 	else
 	{
 		//如果父节点也是CallExpression，直接放入参数列表
-		map[parent]->push_back(std::move(expression));
+		auto parentArgs = static_cast<std::vector<std::unique_ptr<CppExpr>>*>(map[parent]);
+		parentArgs->push_back(std::move(expression));
 	}
 }
 
