@@ -13,69 +13,81 @@
       <UniqueIdentifier>{67DA6AB6-F800-4c08-8B7A-83BB121AAD01}</UniqueIdentifier>
       <Extensions>rc;ico;cur;bmp;dlg;rc2;rct;bin;rgs;gif;jpg;jpeg;jpe;resx;tiff;tif;png;wav;mfcribbon-ms</Extensions>
     </Filter>
-    <Filter Include="头文件\ast traverser">
+    <Filter Include="头文件\1-tokenizer">
+      <UniqueIdentifier>{7948e86e-36eb-4b9c-860c-96f9b10c2c74}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="头文件\2-parser">
+      <UniqueIdentifier>{ad592d0c-7399-4f7e-956a-712aa9155436}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="头文件\3-ast traverser">
       <UniqueIdentifier>{4c62ab7f-bbc9-4ddb-803e-a9415c81bd54}</UniqueIdentifier>
     </Filter>
-    <Filter Include="源文件\ast traverser">
-      <UniqueIdentifier>{15da85ac-e4af-40e7-93ba-51d82c878523}</UniqueIdentifier>
-    </Filter>
-    <Filter Include="头文件\transformer">
+    <Filter Include="头文件\4-transformer">
       <UniqueIdentifier>{cbce1676-a364-48be-834d-67a67133126b}</UniqueIdentifier>
     </Filter>
-    <Filter Include="源文件\transfomer">
+    <Filter Include="源文件\3-ast traverser">
+      <UniqueIdentifier>{15da85ac-e4af-40e7-93ba-51d82c878523}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="源文件\4-transfomer">
       <UniqueIdentifier>{0b57e13a-1e51-4972-b90f-46d59298a4cc}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="源文件\1-tokenizer">
+      <UniqueIdentifier>{b2496391-9227-4a8c-a945-1feec7dc5120}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="源文件\2-parser">
+      <UniqueIdentifier>{af24c38c-9224-4eae-b269-89bfec821471}</UniqueIdentifier>
     </Filter>
   </ItemGroup>
   <ItemGroup>
     <ClCompile Include="main.cpp">
       <Filter>源文件</Filter>
     </ClCompile>
-    <ClCompile Include="tokenizer.cpp">
-      <Filter>源文件</Filter>
-    </ClCompile>
-    <ClCompile Include="parser.cpp">
-      <Filter>源文件</Filter>
-    </ClCompile>
     <ClCompile Include="traverser.cpp">
-      <Filter>源文件\ast traverser</Filter>
+      <Filter>源文件\3-ast traverser</Filter>
     </ClCompile>
     <ClCompile Include="visitor.cpp">
-      <Filter>源文件\ast traverser</Filter>
+      <Filter>源文件\3-ast traverser</Filter>
     </ClCompile>
     <ClCompile Include="transformer.cpp">
-      <Filter>源文件\transfomer</Filter>
+      <Filter>源文件\4-transfomer</Filter>
     </ClCompile>
     <ClCompile Include="new_ast.cpp">
-      <Filter>源文件\transfomer</Filter>
+      <Filter>源文件\4-transfomer</Filter>
+    </ClCompile>
+    <ClCompile Include="tokenizer.cpp">
+      <Filter>源文件\1-tokenizer</Filter>
     </ClCompile>
     <ClCompile Include="ast.cpp">
-      <Filter>源文件</Filter>
+      <Filter>源文件\2-parser</Filter>
+    </ClCompile>
+    <ClCompile Include="parser.cpp">
+      <Filter>源文件\2-parser</Filter>
     </ClCompile>
   </ItemGroup>
   <ItemGroup>
     <Text Include="EBNF.txt" />
   </ItemGroup>
   <ItemGroup>
-    <ClInclude Include="tokenizer.h">
-      <Filter>头文件</Filter>
-    </ClInclude>
-    <ClInclude Include="ast.h">
-      <Filter>头文件</Filter>
-    </ClInclude>
-    <ClInclude Include="parser.h">
-      <Filter>头文件</Filter>
-    </ClInclude>
     <ClInclude Include="visitor.h">
-      <Filter>头文件\ast traverser</Filter>
+      <Filter>头文件\3-ast traverser</Filter>
     </ClInclude>
     <ClInclude Include="traverser.h">
-      <Filter>头文件\ast traverser</Filter>
+      <Filter>头文件\3-ast traverser</Filter>
     </ClInclude>
     <ClInclude Include="new_ast.h">
-      <Filter>头文件\transformer</Filter>
+      <Filter>头文件\4-transformer</Filter>
     </ClInclude>
     <ClInclude Include="transformer.h">
-      <Filter>头文件\transformer</Filter>
+      <Filter>头文件\4-transformer</Filter>
+    </ClInclude>
+    <ClInclude Include="tokenizer.h">
+      <Filter>头文件\1-tokenizer</Filter>
+    </ClInclude>
+    <ClInclude Include="parser.h">
+      <Filter>头文件\2-parser</Filter>
+    </ClInclude>
+    <ClInclude Include="ast.h">
+      <Filter>头文件\2-parser</Filter>
     </ClInclude>
   </ItemGroup>
 </Project>
