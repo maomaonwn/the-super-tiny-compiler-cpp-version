@@ -1,2 +1,4 @@
-﻿  new_ast.cpp
+﻿  code_generator.cpp
+  main.cpp
+  正在生成代码...
   compiler.vcxproj -> C:\Programming\Git\CppCompiler\Proj\x64\Debug\compiler.exe

@@ -3,6 +3,7 @@
 #include "parser.h"
 #include "traverser.h"
 #include "transformer.h"
+#include "code_generator.h"
 
 using namespace std;
 
@@ -32,6 +33,11 @@ int main()
 	Traverser::traverse(ast.get(), transformer);  //traverser构造并遍历新ASTs
 	cout << endl;
 	transformer.new_ast->print();
+
+	cout << "------------------- Generated Code-----------------------" << endl;
+	Generator generator;
+	string output = generator.generate(transformer.new_ast.get());
+	cout << output << endl;
 
 	return 0;
 }

@@ -37,6 +37,12 @@
     <Filter Include="源文件\2-parser">
       <UniqueIdentifier>{af24c38c-9224-4eae-b269-89bfec821471}</UniqueIdentifier>
     </Filter>
+    <Filter Include="头文件\5-code generator">
+      <UniqueIdentifier>{22fe641d-1053-425a-83cb-10528f6566bc}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="源文件\5-code generator">
+      <UniqueIdentifier>{f27ab80e-6a47-4b8b-b226-0ad67685c272}</UniqueIdentifier>
+    </Filter>
   </ItemGroup>
   <ItemGroup>
     <ClCompile Include="main.cpp">
@@ -63,6 +69,9 @@
     <ClCompile Include="parser.cpp">
       <Filter>源文件\2-parser</Filter>
     </ClCompile>
+    <ClCompile Include="code_generator.cpp">
+      <Filter>源文件\5-code generator</Filter>
+    </ClCompile>
   </ItemGroup>
   <ItemGroup>
     <Text Include="EBNF.txt" />
@@ -88,6 +97,9 @@
     </ClInclude>
     <ClInclude Include="ast.h">
       <Filter>头文件\2-parser</Filter>
+    </ClInclude>
+    <ClInclude Include="code_generator.h">
+      <Filter>头文件\5-code generator</Filter>
     </ClInclude>
   </ItemGroup>
 </Project>
