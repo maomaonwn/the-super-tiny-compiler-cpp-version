@@ -125,6 +125,7 @@
   <ItemGroup>
     <ClCompile Include="ast.cpp" />
     <ClCompile Include="code_generator.cpp" />
+    <ClCompile Include="compiler.cpp" />
     <ClCompile Include="main.cpp" />
     <ClCompile Include="new_ast.cpp" />
     <ClCompile Include="parser.cpp" />
@@ -139,6 +140,7 @@
   <ItemGroup>
     <ClInclude Include="ast.h" />
     <ClInclude Include="code_generator.h" />
+    <ClInclude Include="compiler.h" />
     <ClInclude Include="new_ast.h" />
     <ClInclude Include="parser.h" />
     <ClInclude Include="tokenizer.h" />

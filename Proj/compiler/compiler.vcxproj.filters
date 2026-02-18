@@ -43,6 +43,12 @@
     <Filter Include="源文件\5-code generator">
       <UniqueIdentifier>{f27ab80e-6a47-4b8b-b226-0ad67685c272}</UniqueIdentifier>
     </Filter>
+    <Filter Include="头文件\6-compile func">
+      <UniqueIdentifier>{36b31a67-c160-4da3-89a2-b8136a960c8f}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="源文件\6-compile func">
+      <UniqueIdentifier>{a8ca72bd-21a8-473a-aaa3-fec227000f01}</UniqueIdentifier>
+    </Filter>
   </ItemGroup>
   <ItemGroup>
     <ClCompile Include="main.cpp">
@@ -72,6 +78,9 @@
     <ClCompile Include="code_generator.cpp">
       <Filter>源文件\5-code generator</Filter>
     </ClCompile>
+    <ClCompile Include="compiler.cpp">
+      <Filter>源文件\6-compile func</Filter>
+    </ClCompile>
   </ItemGroup>
   <ItemGroup>
     <Text Include="EBNF.txt" />
@@ -100,6 +109,9 @@
     </ClInclude>
     <ClInclude Include="code_generator.h">
       <Filter>头文件\5-code generator</Filter>
+    </ClInclude>
+    <ClInclude Include="compiler.h">
+      <Filter>头文件\6-compile func</Filter>
     </ClInclude>
   </ItemGroup>
 </Project>
