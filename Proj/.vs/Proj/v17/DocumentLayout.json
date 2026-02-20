@@ -66,8 +66,7 @@
               "RelativeToolTip": "compiler\\compiler.cpp",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAtAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
-              "WhenOpened": "2026-02-18T09:58:46.394Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-02-18T09:58:46.394Z"
             },
             {
               "$type": "Document",
@@ -79,8 +78,7 @@
               "RelativeToolTip": "compiler\\compiler.h",
               "ViewState": "AgIAAAMAAAAAAAAAAAAAAA4AAAAIAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000680|",
-              "WhenOpened": "2026-02-18T09:58:18.672Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-02-18T09:58:18.672Z"
             },
             {
               "$type": "Document",
@@ -90,7 +88,7 @@
               "RelativeDocumentMoniker": "compiler\\main.cpp",
               "ToolTip": "C:\\Programming\\Git\\CppCompiler\\Proj\\compiler\\main.cpp",
               "RelativeToolTip": "compiler\\main.cpp",
-              "ViewState": "AgIAACQAAAAAAAAAAAAAADEAAAAMAAAAAAAAAA==",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAFgAAAAaAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
               "WhenOpened": "2026-02-18T09:17:41.215Z",
               "EditorCaption": ""
@@ -153,8 +151,7 @@
               "RelativeToolTip": "compiler\\traverser.cpp",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
-              "WhenOpened": "2026-02-17T10:21:13.584Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-02-17T10:21:13.584Z"
             },
             {
               "$type": "Document",
