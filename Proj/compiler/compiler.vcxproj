@@ -135,9 +135,6 @@
     <ClCompile Include="visitor.cpp" />
   </ItemGroup>
   <ItemGroup>
-    <Text Include="EBNF.txt" />
-  </ItemGroup>
-  <ItemGroup>
     <ClInclude Include="ast.h" />
     <ClInclude Include="code_generator.h" />
     <ClInclude Include="compiler.h" />

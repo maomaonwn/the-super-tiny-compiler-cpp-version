@@ -83,9 +83,6 @@
     </ClCompile>
   </ItemGroup>
   <ItemGroup>
-    <Text Include="EBNF.txt" />
-  </ItemGroup>
-  <ItemGroup>
     <ClInclude Include="visitor.h">
       <Filter>头文件\3-ast traverser</Filter>
     </ClInclude>
